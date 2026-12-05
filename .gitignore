@@ -6,3 +6,5 @@ env
 !.env.example
 dist/
 build/
+
+server/data/mongodb/
